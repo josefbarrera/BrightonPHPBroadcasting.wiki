@@ -572,7 +572,7 @@ Model created successfully.
   ...
   ~~~
 
-12. To do autoscrolling use vanilla javascript with [MutationObserver](https://medium.com/@heatherbooker/how-to-auto-scroll-to-the-bottom-of-a-div-415e967e7a24) [object](https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver).
+13. To do autoscrolling use vanilla javascript with [MutationObserver](https://medium.com/@heatherbooker/how-to-auto-scroll-to-the-bottom-of-a-div-415e967e7a24) [object](https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver).
 
   ~~~
   var messages_list = document.querySelector('.messages-list');
