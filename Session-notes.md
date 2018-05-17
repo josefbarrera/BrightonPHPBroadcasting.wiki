@@ -460,7 +460,7 @@ Model created successfully.
   }
   ~~~
 
-6. Change logic in app/Http/Controllers/ScriptController.php to execute the external script
+9. Change logic in app/Http/Controllers/ScriptController.php to execute the external script
 
   ~~~
   ...
@@ -474,9 +474,9 @@ Model created successfully.
   }
   ~~~
 
-7. Test if the messages are being displayed in the browser
+10. Test if the messages are being displayed in the browser
 
-8. Add action to retrieve the last 15 messages and display them upon page load and add logic in app.js to retrieve them via ajax and add them to the vue instance
+11. Add action to retrieve the last 15 messages and display them upon page load and add logic in app.js to retrieve them via ajax and add them to the vue instance
 
   Add this to ScriptsController.php
 
@@ -499,7 +499,7 @@ Model created successfully.
   }
   ~~~
 
-9.  Add Ajax call to vue component to obtain the last 15 messages, add this to resources/assets/js/app.js inside the mounted member of the vue instance
+12.  Add Ajax call to vue component to obtain the last 15 messages, add this to resources/assets/js/app.js inside the mounted member of the vue instance
 
   ~~~
   window.axios.get('/messages')
@@ -508,13 +508,13 @@ Model created successfully.
        });
   ~~~
 
-10. Add route for the getLatestMessages action to routes/web.php
+13. Add route for the getLatestMessages action to routes/web.php
 
   ~~~
   Route::get('/messages', 'ScriptsController@getLatestMessages');
   ~~~
 
-11. Add method in MessagesBoard.vue to determine the class for the list items based on the message type
+14. Add method in MessagesBoard.vue to determine the class for the list items based on the message type
 
   ~~~
           methods: {
@@ -546,7 +546,7 @@ Model created successfully.
 
   Demonstrate what it looks like for two users using an incognito window
 
-12. Add logic in app.js to disable submit button whilst the process is executing
+15. Add logic in app.js to disable submit button whilst the process is executing
 
   ~~~
   ...
@@ -572,7 +572,7 @@ Model created successfully.
   ...
   ~~~
 
-13. To do autoscrolling use vanilla javascript with [MutationObserver](https://medium.com/@heatherbooker/how-to-auto-scroll-to-the-bottom-of-a-div-415e967e7a24) [object](https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver).
+16. To do autoscrolling use vanilla javascript with [MutationObserver](https://medium.com/@heatherbooker/how-to-auto-scroll-to-the-bottom-of-a-div-415e967e7a24) [object](https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver).
 
   ~~~
   var messages_list = document.querySelector('.messages-list');
