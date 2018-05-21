@@ -587,3 +587,11 @@ Model created successfully.
   ~~~
 
 Optional, if there is time, show how errors found by the php linter would be displayed.
+
+## Resources
+
+1. Session repo: https://github.com/josefbarrera/BrightonPHPBroadcasting
+2. Laravel Broadcasting: https://laravel.com/docs/5.6/broadcasting 
+3. VueJS: https://vuejs.org/ 
+4. Laradock: http://laradock.io/ 
+5. Symfony’s Process component: http://symfony.com/doc/current/components/process.html 
