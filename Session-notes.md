@@ -152,7 +152,7 @@ added 30 packages in 3.29s
   ~~~
   protected $listen = [
       'App\Events\EmitScriptOutput' => [
-          'App\Listeners\StoreEmittedOuput',
+          'App\Listeners\StoreEmittedOutput',
       ],
   ];
   ~~~
